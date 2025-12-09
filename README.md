@@ -1,47 +1,55 @@
-The 90's Gym Website
+# 🏋️ The 90's Gym Website
 
-A modern Gym Management Website built with Flask, HTML, CSS, and Jinja2 templates. This project showcases membership plans, about us section, and a simple navigation interface.
+A **modern Gym Management Website** built with **Flask**, **HTML**, **CSS**, and **Jinja2 templates**.  
+This project showcases **membership plans**, **about us section**, and a simple **navigation interface**.
 
-Features
+---
 
-Home Page: Hero section with call-to-action button.
+## ✨ Features
 
-About Page: Highlights gym facilities and services.
+### 🏠 Home Page
+- Hero section with call-to-action button.  
 
-Membership Page: Dynamic membership plans loaded from Flask backend.
+### 📖 About Page
+- Highlights gym facilities and services.  
 
-Responsive Design: Works on desktop and mobile.
+### 💳 Membership Page
+- Dynamic membership plans loaded from Flask backend.  
 
-Styled with CSS: Modern, clean, and attractive UI.
+### 📱 Responsive Design
+- Works on desktop and mobile devices.  
 
-Screenshots
+### 🎨 Styled with CSS
+- Modern, clean, and attractive UI.  
 
-(Add screenshots of your website here for clarity)
+---
 
-Technologies Used
+## 📸 Screenshots
 
-Python 3
+*(Add screenshots of your website here for clarity)*  
 
-Flask
+---
 
-HTML5 / CSS3
+## 🛠️ Technologies Used
 
-Jinja2 Templating Engine
+- **Python 3**  
+- **Flask**  
+- **HTML5 / CSS3**  
+- **Jinja2 Templating Engine**  
 
-Installation
+---
 
-Clone the repository
+## 🚀 Installation
 
+### 1️⃣ Clone the repository
+```bash
 git clone https://github.com/yourusername/your-repo-name.git
 cd your-repo-name
 
-
 Create a virtual environment
-
 python -m venv venv
 
-
-Activate the virtual environment
+3️⃣ Activate the virtual environment
 
 Windows:
 
@@ -52,16 +60,14 @@ Mac/Linux:
 
 source venv/bin/activate
 
-
-Install dependencies
-
+4️⃣ Install dependencies
 pip install flask
 
-Running the App
+▶️ Running the App
 
 Make sure you are in the project directory and virtual environment is active.
 
-Run the Flask app:
+Run the Flask application:
 
 python app.py
 
@@ -70,7 +76,8 @@ Open your browser and go to:
 
 http://127.0.0.1:5000/
 
-Project Structure
+📁 Project Structure
+
 the-90s-gym/
 │
 ├── static/
@@ -82,14 +89,3 @@ the-90s-gym/
 ├── app.py                 # Flask application
 └── README.md              # Project documentation
 
-Customization
-
-Update membership plans in app.py.
-
-Replace images and text in the templates folder.
-
-Modify styling in static/style.css to match your brand.
-
-License
-
-This project is open-source and free to use.
